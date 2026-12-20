@@ -66,3 +66,18 @@ The résumé is one section of a personal site, not the whole site. Long-form co
 (notes, ideas, essays) needs a build-time prerender or Astro decision **recorded as an
 ADR before the first long-form page is added** — a client-rendered SPA serves crawlers
 an empty shell. See `docs/ARCHITECTURE.md` → *Adding dynamic features later*.
+
+<!-- adam:begin - managed by `python tools/adam.py connect`; edit outside this block -->
+## Delivered with ADAM
+
+This repository is delivered through **ADAM**, a spec-driven agentic development framework
+(checkout: `/Users/adamaurelio/Library/CloudStorage/OneDrive-Personal/Apps/Developer/agentic_engineering`). Routing comes from the ADAM block in `~/.claude/CLAUDE.md`; if it
+isn't loaded, ask the developer to run `python /Users/adamaurelio/Library/CloudStorage/OneDrive-Personal/Apps/Developer/agentic_engineering/tools/adam.py connect user --apply`.
+Rules for this repository:
+
+- Work from one change spec in `docs/changes/<slug>.md`; write no code until
+  `python /Users/adamaurelio/Library/CloudStorage/OneDrive-Personal/Apps/Developer/agentic_engineering/tools/adam.py spec check docs/changes/<slug>.md --require-status CONFIRMED`
+  passes.
+- Findings go in `docs/<PROJECT>_FINDINGS.md`; review runs in a fresh-context subagent.
+- Never commit credentials, `.env` files, Terraform state, or production data.
+<!-- adam:end -->
