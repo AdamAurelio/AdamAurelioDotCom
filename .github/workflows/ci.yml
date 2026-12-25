@@ -66,7 +66,9 @@ jobs:
   # End-to-end smoke + accessibility (Playwright). Builds, serves via vite
   # preview, and drives a real browser. Frontend Standards §12 (E2E gate).
   e2e:
-    runs-on: ubuntu-latest
+    # Playwright 1.x has no chromium build for ubuntu-26.04 (the current
+    # ubuntu-latest); pin to 24.04 until Playwright catches up.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
