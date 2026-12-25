@@ -5,7 +5,8 @@ import { site } from "./site";
 
 export const seoDescription =
   "Selected projects by Adam Aurelio — enterprise automation, spec-driven " +
-  "development, Oracle applications, and this cloud-deployed website.";
+  "development, Oracle applications, my iOS app Matchday Subs, and this " +
+  "cloud-deployed website.";
 
 export const projects = [
   {
@@ -20,7 +21,7 @@ export const projects = [
     name: "Spec-driven, AI-assisted delivery",
     stack: ["OpenSpec", "SpecKit", "Azure DevOps"],
     blurb:
-      "Helping evaluate spec-driven frameworks and build a requirements agent; demoed a gated workflow that turns requirements into work items.",
+      "Developed a modular, spec-driven SDLC framework for enterprise AI-assisted delivery: a gated workflow that turns requirements into work items, plus a business requirements agent.",
   },
   {
     icon: "workflow",
@@ -34,6 +35,15 @@ export const projects = [
     name: "Operational KPI dashboards",
     stack: ["Oracle APEX", "PL/SQL"],
     blurb: "Dashboards for operational KPIs and environmental-compliance reporting.",
+  },
+  {
+    icon: "shirt",
+    name: "Matchday Subs",
+    stack: ["Capacitor", "JavaScript", "iOS", "Android"],
+    blurb:
+      "My iOS app for youth soccer coaches: fair playing time and rotations, minutes shared the way top clubs rotate a squad. Works at the field with or without a signal.",
+    href: site.links.matchdaySubs,
+    hrefLabel: "Get it on the App Store",
   },
   {
     icon: "rocket",

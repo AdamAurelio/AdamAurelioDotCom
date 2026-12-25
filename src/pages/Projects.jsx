@@ -48,7 +48,7 @@ const Projects = () => {
       <PageHeader
         kicker="Projects"
         title="Things I've worked on"
-        lede="A few highlights, from enterprise automation to this site."
+        lede="A few highlights, from enterprise automation to my App Store app."
         className="mb-12 max-w-2xl"
       />
 

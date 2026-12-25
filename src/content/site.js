@@ -23,6 +23,8 @@ export const site = {
     linkedin: "https://linkedin.com/in/adamaurelio",
     linkedinDisplay: "linkedin.com/in/adamaurelio",
     repo: "https://github.com/AdamAurelio/AdamAurelioDotCom",
+    matchdaySubs: "https://apps.apple.com/us/app/matchday-subs-youth-soccer/id6846277521",
+    matchdaySubsDisplay: "Matchday Subs on the App Store",
   },
 
   images: {

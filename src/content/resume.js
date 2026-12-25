@@ -82,8 +82,7 @@ export const experience = [
             title: "AI-Assisted Engineering & Solution Design",
             icon: "sparkles",
             bullets: [
-              "Demonstrated a gated AI-assisted workflow that gathers requirements and creates and updates Azure DevOps work items through Azure CLI.",
-              "Contributed to evaluation of spec-driven development frameworks and development of a business requirements agent, with work on approvals, solution documentation, and UAT test cases.",
+              "Developed a modular, spec-driven SDLC framework for enterprise AI-assisted delivery: demonstrated a gated workflow that gathers requirements and creates and updates Azure DevOps work items through Azure CLI, and developed a business requirements agent with approvals, solution documentation, and UAT test cases.",
               "Authored a proposed solution design covering Oracle APEX, PL/SQL services, Databricks integration, role-based permissions, requirements traceability, and UAT scenarios.",
             ],
           },
