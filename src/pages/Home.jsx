@@ -1,7 +1,6 @@
 /* eslint-disable react/prop-types */
 import Reveal from "../components/Reveal";
 import Odometer from "../components/Odometer";
-import LocalTime from "../components/LocalTime";
 import Seo from "../components/Seo";
 import Container from "../components/ui/Container";
 import Card from "../components/ui/Card";
@@ -105,7 +104,7 @@ const Home = () => {
           </Reveal>
           <Reveal immediate className="flex justify-center">
             {/* The photo on a paper disc, inside a gold ring that draws once
-                and holds still, with Des Moines' local time on a glass plaque. */}
+                and holds still. */}
             <div className="relative h-72 w-72">
               <div
                 className="absolute inset-0 translate-x-4 translate-y-4 rounded-full bg-[var(--disc)] transition-colors"
@@ -128,16 +127,6 @@ const Home = () => {
                 fetchPriority="high"
                 className="relative w-72 h-72 object-cover rounded-full shadow-2xl ring-4 ring-navy-50 dark:ring-navy-950"
               />
-              <div className="glass absolute -right-3 min-[481px]:-right-[3.25rem] -bottom-6 z-[2] rounded-2xl px-[0.95rem] py-3">
-                <p className="flex items-center gap-2 whitespace-nowrap text-[0.85rem] font-medium text-navy-900 dark:text-navy-100">
-                  <span className="status-dot" aria-hidden="true" />
-                  Des Moines
-                  <span className="text-navy-600 dark:text-navy-300" aria-hidden="true">
-                    ·
-                  </span>
-                  <LocalTime />
-                </p>
-              </div>
             </div>
           </Reveal>
         </div>

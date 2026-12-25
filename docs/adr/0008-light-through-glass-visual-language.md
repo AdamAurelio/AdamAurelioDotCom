@@ -18,7 +18,7 @@ and status light for the engineer. The site must stay static, CSP-strict
 
 Adopt the mockup's proposed look and motion site-wide, built from CSS custom
 properties and keyframes in `src/styles/index.css`, plus a few small
-components (`BrandMark`, `Odometer`, `LocalTime`). No animation library.
+components (`BrandMark`, `Odometer`). No animation library.
 
 ## Rationale
 
